@@ -1,0 +1,6 @@
+repository = "ch55secake/augur"
+
+[artifacts]
+checksums = "checksums.txt"
+archive = "augur_{version}_{os}_{arch}.tar.gz"
+targets = ["linux/amd64", "linux/arm64", "darwin/arm64"]

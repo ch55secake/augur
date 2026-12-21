@@ -9,10 +9,22 @@ permissions:
   contents: read
 
 jobs:
-  release:
+  rehearse:
+    if: github.event_name == 'pull_request'
     permissions:
-      contents: write
-    uses: ch55secake/conflux/.github/workflows/go.yml@186b840c2b20c55af2e2f1f89441bd5905d24cf5
+      contents: read
+    uses: ch55secake/conflux/.github/workflows/go-rehearse.yml@f5b8350bd251db981bf18219772a0450f398f030
     with:
       binary: augur
       package: ./cmd/augur
+
+  release:
+    if: github.ref == 'refs/heads/main'
+    permissions:
+      contents: write
+      id-token: write
+    uses: ch55secake/conflux/.github/workflows/go.yml@f5b8350bd251db981bf18219772a0450f398f030
+    with:
+      binary: augur
+      package: ./cmd/augur
+      resonance-project: augur

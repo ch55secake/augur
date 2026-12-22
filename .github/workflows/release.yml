@@ -13,7 +13,7 @@ jobs:
     if: github.event_name == 'pull_request'
     permissions:
       contents: read
-    uses: ch55secake/conflux/.github/workflows/go-rehearse.yml@f5b8350bd251db981bf18219772a0450f398f030
+    uses: ch55secake/conflux/.github/workflows/go-rehearse.yml@4ee645d9c4e11166b8ddc7b1fd84c3103ca09b71
     with:
       binary: augur
       package: ./cmd/augur
@@ -23,7 +23,7 @@ jobs:
     permissions:
       contents: write
       id-token: write
-    uses: ch55secake/conflux/.github/workflows/go.yml@f5b8350bd251db981bf18219772a0450f398f030
+    uses: ch55secake/conflux/.github/workflows/go.yml@4ee645d9c4e11166b8ddc7b1fd84c3103ca09b71
     with:
       binary: augur
       package: ./cmd/augur

@@ -23,7 +23,7 @@ jobs:
     permissions:
       contents: write
       id-token: write
-    uses: ch55secake/conflux/.github/workflows/go.yml@0a9d58d1bb505bb5da188d33063926723de4b40d
+    uses: ch55secake/conflux/.github/workflows/go.yml@8506fa0c4a31fbfe6d8e2fa26d4291d3455bcfdf
     with:
       binary: augur
       package: ./cmd/augur
